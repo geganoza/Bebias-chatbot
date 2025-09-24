@@ -1,9 +1,9 @@
-// next.config.static.ts - for static export
+ // next.config.static.ts - for static export
 import type { NextConfig } from "next";
 
-const nextConfig = {
+const nextConfig: NextConfig = {
   eslint: { ignoreDuringBuilds: true },
-  output: 'export',
+  // output: 'export', // disabled to allow dynamic app routes (runtime APIs)
   trailingSlash: true,
   images: {
     unoptimized: true,
